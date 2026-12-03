@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>GoldDecoder: Gold Price Drivers - Portfolio Details</title>
+  <meta name="description" content="GoldDecoder: a regime-aware OLS model of world gold price drivers with Newey–West inference, Shapley decomposition, and an interactive scenario simulator on Hugging Face.">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Style
+  * Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
+  * Updated: Jul 02 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="portfolio-details-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <!-- Uncomment the line below if you also wish to use an text logo -->
+        <!-- <h1 class="sitename">Style</h1>  -->
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+
+        <div class="profile-img">
+          <img src="assets/img/profile/yabunayya.webp" alt="" class="img-fluid rounded-circle">
+        </div>
+
+        <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+          <!-- Uncomment the line below if you also wish to use an image logo -->
+          <!-- <img src="assets/img/logo.webp" alt=""> -->
+          <h1 class="sitename">Yabunayya Habibi</h1>
+        </a>
+
+        <div class="social-links text-center">
+          <a href="https://x.com/YabunayyaH" class="twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.facebook.com/share/1A33Qwk4ka/" class="facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/yabunayyah?xtok=MTJna3o3bm93enB0Mg==" class="instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="google-plus"><i class="bi bi-skype"></i></a>
+          <a href="https://www.linkedin.com/in/yabunayya-habibi-086b30115/" class="linkedin"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Dropdown 1</a></li>
+              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 2</a></li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title light-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Portfolio Details</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Portfolio Details</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="portfolio-details-media">
+              <div class="main-image">
+                <div class="portfolio-details-slider swiper init-swiper" data-aos="zoom-in">
+                  <script type="application/json" class="swiper-config">
+                    {
+                      "loop": true,
+                      "speed": 1000,
+                      "autoplay": {
+                        "delay": 6000
+                      },
+                      "effect": "creative",
+                      "creativeEffect": {
+                        "prev": {
+                          "shadow": true,
+                          "translate": [0, 0, -400]
+                        },
+                        "next": {
+                          "translate": ["100%", 0, 0]
+                        }
+                      },
+                      "slidesPerView": 1,
+                      "navigation": {
+                        "nextEl": ".swiper-button-next",
+                        "prevEl": ".swiper-button-prev"
+                      }
+                    }
+                  </script>
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <img src="assets/img/portfolio/gold/gold-simulator.webp" alt="GoldDecoder scenario simulator with factor sliders and next-month price estimate" class="img-fluid">
+                    </div>
+                    <div class="swiper-slide">
+                      <img src="assets/img/portfolio/gold/gold-price.webp" alt="World gold price, month-end, 2010 to 2026, with the March 2022 regime marked" class="img-fluid">
+                    </div>
+                    <div class="swiper-slide">
+                      <img src="assets/img/portfolio/gold/gold-coefficients.webp" alt="Final model coefficients with 95% confidence intervals" class="img-fluid">
+                    </div>
+                    <div class="swiper-slide">
+                      <img src="assets/img/portfolio/gold/gold-shapley.webp" alt="Shapley decomposition of model R-squared by factor" class="img-fluid">
+                    </div>
+                  </div>
+                  <div class="swiper-button-prev"></div>
+                  <div class="swiper-button-next"></div>
+                </div>
+              </div>
+
+              <div class="thumbnail-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="row g-2 mt-3">
+                  <div class="col-3">
+                    <img src="assets/img/portfolio/gold/gold-regime.webp" alt="Chow test, robust Wald test and break-date scan" class="img-fluid glightbox">
+                  </div>
+                  <div class="col-3">
+                    <img src="assets/img/portfolio/gold/gold-fit.webp" alt="Actual vs explained monthly gold returns" class="img-fluid glightbox">
+                  </div>
+                  <div class="col-3">
+                    <img src="assets/img/portfolio/gold/gold-coefficients.webp" alt="Final model coefficients" class="img-fluid glightbox">
+                  </div>
+                  <div class="col-3">
+                    <img src="assets/img/portfolio/gold/gold-shapley.webp" alt="Shapley R-squared contributions" class="img-fluid glightbox">
+                  </div>
+                </div>
+              </div>
+
+              <div class="tech-stack-badges" data-aos="fade-up" data-aos-delay="300">
+                <span>Python</span>
+                <span>statsmodels</span>
+                <span>OLS + Newey–West</span>
+                <span>Shapley Decomposition</span>
+                <span>Gradio</span>
+                <span>Plotly</span>
+                <span>Google Colab</span>
+                <span>Hugging Face</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="portfolio-details-content">
+              <div class="project-meta">
+                <div class="badge-wrapper">
+                  <span class="project-badge">Financial Econometrics</span>
+                </div>
+                <div class="date-client">
+                  <div class="meta-item">
+                    <i class="bi bi-calendar-check"></i>
+                    <span>December 2026</span>
+                  </div>
+                  <div class="meta-item">
+                    <i class="bi bi-person-workspace"></i>
+                    <span>Personal Project</span>
+                  </div>
+                </div>
+              </div>
+
+              <h2 class="project-title">GoldDecoder: Macro Drivers of Gold Prices and the 2022 Regime Shift</h2>
+
+              <div class="project-website">
+                <i class="bi bi-link-45deg"></i>
+                <a href="https://huggingface.co/spaces/Yabunayya/gold-decoder" target="_blank">GoldDecoder - Project App</a>
+              </div>
+
+              <div class="project-overview">
+                <p class="lead">
+                  An interactive app that explains what moves the world gold price. A diagnostically tested OLS model with Newey–West inference, estimated on <b>201 months of data (March 2010 – November 2026)</b>, shows that the <b>US real yield and the dollar index account for about 88%</b> of the variation the model explains (R² = 0.356), and that gold's link to real yields <b>weakened sharply after a structural break in early 2022</b>.
+                </p>
+                <p><i>Technical summary: from a naive regression to a regime-aware, assumption-tested model and a live scenario simulator.</i></p>
+
+                <div class="accordion project-accordion" id="portfolio-details-projectAccordion">
+
+                  <!-- 1. Project Overview -->
+                  <div class="accordion-item" data-aos="fade-up">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#portfolio-details-collapse-1" aria-expanded="true" aria-controls="portfolio-details-collapse-1">
+                        <i class="bi bi-clipboard-data me-2"></i> Project Overview
+                      </button>
+                    </h2>
+                    <div id="portfolio-details-collapse-1" class="accordion-collapse collapse show" data-bs-parent="#portfolio-details-projectAccordion">
+                      <div class="accordion-body">
+                        <p>Gold hit record highs after 2022 even as US real interest rates rose sharply, which textbook valuation says should have pushed it down. This project asks which macro-financial factors actually drive monthly gold returns, whether those relationships changed around 2022, and how much each factor contributes.</p>
+
+                        <p><b>Why a Regression Model, Not a Neural Network?</b></p>
+                        <p>The goal is <b>explanation</b>, not black-box prediction: which factors matter, by how much, and whether the effect is statistically reliable. With roughly 200 monthly observations, a transparent linear model with honest standard errors answers these questions better than deep learning. LSTM, ARIMAX and gradient boosting were explored early on and set aside as unsuitable for this goal and sample size.</p>
+
+                        <div class="p-3 my-3 rounded" style="border-left: 4px solid var(--accent-color); background-color: color-mix(in srgb, var(--accent-color), transparent 92%);">
+                          <p class="mb-0"><b>Key Takeaway:</b> Before 2022, the real yield was gold's strongest driver. After the break, its effect is <b>about three-quarters weaker and no longer statistically significant</b>, while an unexplained upward drift appears, consistent with structural demand such as central-bank buying.</p>
+                        </div>
+
+                        <p><b>Data</b></p>
+                        <p>All series are downloaded automatically, aggregated to month-end, and transformed to changes so the regression is not spurious:</p>
+                        <div class="table-responsive">
+                          <table class="table table-sm table-bordered align-middle small">
+                            <thead class="table-light">
+                              <tr>
+                                <th>Variable</th>
+                                <th>Source (code)</th>
+                                <th>Transformation</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr><td>Gold price (dependent)</td><td>Yahoo Finance (GC=F)</td><td>Δlog × 100</td></tr>
+                              <tr><td>US dollar index</td><td>Yahoo Finance (DX-Y.NYB)</td><td>Δlog</td></tr>
+                              <tr><td>VIX</td><td>Yahoo Finance (^VIX)</td><td>Δ points</td></tr>
+                              <tr><td>WTI crude oil</td><td>Yahoo Finance (CL=F)</td><td>Δlog</td></tr>
+                              <tr><td>Fed funds rate</td><td>FRED (FEDFUNDS)</td><td>Δ pp</td></tr>
+                              <tr><td>US CPI</td><td>FRED (CPIAUCSL)</td><td>Δlog, lagged 1 month</td></tr>
+                              <tr><td>10-year breakeven inflation</td><td>FRED (T10YIE)</td><td>Δ pp</td></tr>
+                              <tr><td>10-year real yield (TIPS)</td><td>FRED (DFII10)</td><td>Δ pp</td></tr>
+                              <tr><td>Geopolitical risk</td><td>GPR index (Caldara &amp; Iacoviello)</td><td>Δ points</td></tr>
+                            </tbody>
+                          </table>
+                        </div>
+
+                        <p><b>Workflow</b></p>
+                        <p>• <b>1. Data:</b> Automated download from Yahoo Finance, FRED and the GPR index; month-end values.</p>
+                        <p>• <b>2. Preprocessing:</b> Log or level differences; CPI lagged one month for its release delay.</p>
+                        <p>• <b>3. Baseline OLS:</b> Gold return on eight factor changes with constant coefficients.</p>
+                        <p>• <b>4. Classical Diagnostics:</b> VIF, Ramsey RESET, Durbin–Watson, Ljung–Box, Breusch–Pagan, ARCH-LM, Jarque–Bera, Shapiro–Wilk, ADF.</p>
+                        <p>• <b>5. Structural Break:</b> Chow and robust Wald tests, a break-date scan, then a regime dummy plus a dummy × real-yield interaction.</p>
+                        <p>• <b>6. Robust Inference:</b> Newey–West (HAC) standard errors, re-checked at lag 12.</p>
+                        <p>• <b>7. Robustness Checks:</b> Per-factor non-linearity tests with Holm correction, extreme-month dummies, ridge regression.</p>
+                        <p>• <b>8. Interpretation &amp; Deployment:</b> Shapley R² decomposition, conditional scenarios, and a Gradio app on Hugging Face Spaces.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 2. The Challenge -->
+                  <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#portfolio-details-collapse-2" aria-expanded="false" aria-controls="portfolio-details-collapse-2">
+                        <i class="bi bi-exclamation-diamond me-2"></i> The Challenge
+                      </button>
+                    </h2>
+                    <div id="portfolio-details-collapse-2" class="accordion-collapse collapse" data-bs-parent="#portfolio-details-projectAccordion">
+                      <div class="accordion-body">
+                        <p>The hard part was not fitting a regression, but making sure its conclusions could be trusted. The main obstacles:</p>
+                        <p><b>1. Manual, Short Local Data:</b> The first version targeted the Indonesian gold price with the BI rate, local inflation and USD/IDR, but those series needed manual downloads and covered too few years.</p>
+                        <p><b>2. Violated Assumptions:</b> The baseline OLS failed the Ramsey RESET, Ljung–Box, ARCH-LM and Shapiro–Wilk tests: apparent non-linearity, autocorrelated and heteroskedastic errors, and non-normal residuals.</p>
+                        <p><b>3. An Unstable Relationship:</b> A single constant coefficient hid the fact that gold stopped tracking real yields after 2022.</p>
+                        <p><b>4. Collinearity Traps:</b> The nominal 10-year yield is roughly the real yield plus breakeven inflation, so including all three would be nearly perfectly collinear.</p>
+                        <p><b>5. Correlated Drivers:</b> Factors such as the dollar and VIX move together, so ranking them by coefficient size alone is misleading.</p>
+                        <p><b>6. Explaining vs. Forecasting:</b> All factors are observed in the same month as gold, so the model cannot honestly be presented as a price forecaster.</p>
+                        <p><b>7. Fragile Post-2022 Estimates:</b> With fewer than 60 months after the break, adding a single month moved the post-2022 real-yield p-value from 0.047 to above 0.10.</p>
+                        <p><b>8. Deployment Hurdles:</b> Free Gradio Spaces now run only on ZeroGPU, which refused a CPU-only app; Yahoo Finance can block requests from cloud servers.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 3. The Solution -->
+                  <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#portfolio-details-collapse-3" aria-expanded="false" aria-controls="portfolio-details-collapse-3">
+                        <i class="bi bi-award me-2"></i> The Solution
+                      </button>
+                    </h2>
+                    <div id="portfolio-details-collapse-3" class="accordion-collapse collapse" data-bs-parent="#portfolio-details-projectAccordion">
+                      <div class="accordion-body">
+                        <p>Every change to the model was triggered by a failed test, so the final specification is justified step by step rather than chosen by trial and error.</p>
+                        <p>• <b>Manual, Short Local Data:</b> Switched to the world gold price in USD with fully automated global sources; rupiah prices are derived only at the end through the exchange rate.</p>
+                        <p>• <b>Violated Assumptions:</b> A March 2022 regime dummy and a dummy × real-yield interaction removed the RESET failure, showing the "non-linearity" was really a regime change. Newey–West standard errors handle autocorrelation and heteroskedasticity, and scenario ranges use empirical residual quantiles instead of a normality assumption.</p>
+                        <p>• <b>An Unstable Relationship:</b> Confirmed the break with a classical Chow test, a robust Wald test and a break-date scan that peaks in April 2022; a linear post-break trend was not significant, so the break is modeled as a level shift.</p>
+                        <p>• <b>Collinearity Traps:</b> Dropped the nominal yield and kept the real yield and breakeven inflation separately; the maximum VIF stays well below 5.</p>
+                        <p>• <b>Correlated Drivers:</b> Used Shapley (LMG) decomposition, which averages each factor's contribution over every possible ordering, so contributions sum exactly to R².</p>
+                        <p>• <b>Explaining vs. Forecasting:</b> Reframed the app as a <b>conditional scenario simulator</b>: "if the dollar weakens 2%, gold typically moves X%", with confidence intervals and a 95% price range.</p>
+                        <p>• <b>Fragile Post-2022 Estimates:</b> Reported the sensitivity openly instead of hiding it, and re-ran every conclusion with Newey–West lag 12, ridge regression and dummies for the five most extreme months.</p>
+                        <p>• <b>Deployment Hurdles:</b> Added a placeholder <code>@spaces.GPU</code> function so the CPU-only app passes the ZeroGPU startup check, disabled SSR rendering, and shipped a monthly data snapshot so the app works even when live downloads fail.</p>
+
+                        <p><b>Testing Non-Linearity Without Overfitting</b></p>
+                        <p>Each factor was tested for quadratic effects, asymmetric responses to rises versus falls, and restricted cubic splines. With eight factors tested at once, p-values were adjusted with the <b>Holm procedure</b>; no factor showed significant non-linearity, so the linear specification was kept.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 4. Results & Limitations -->
+                  <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#portfolio-details-collapse-4" aria-expanded="false" aria-controls="portfolio-details-collapse-4">
+                        <i class="bi bi-graph-up-arrow me-2"></i> Results &amp; Limitations
+                      </button>
+                    </h2>
+                    <div id="portfolio-details-collapse-4" class="accordion-collapse collapse" data-bs-parent="#portfolio-details-projectAccordion">
+                      <div class="accordion-body">
+                        <p>The final model explains <b>35.6% of monthly gold-return variation</b>. The 2022 break is clear in every test:</p>
+                        <div class="table-responsive">
+                          <table class="table table-sm table-bordered align-middle small">
+                            <thead class="table-light">
+                              <tr>
+                                <th>Test</th>
+                                <th>Result</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr><td>Chow test (March 2022; 144 vs 57 months)</td><td class="text-nowrap">F(9, 183) = 3.25, p = 0.001</td></tr>
+                              <tr><td>Robust Wald test (Newey–West)</td><td>p &lt; 0.001</td></tr>
+                              <tr><td>Break-date scan</td><td>Peak in April 2022 (F = 3.55)</td></tr>
+                              <tr><td>Linear post-break trend</td><td>p = 0.103 → level shift</td></tr>
+                            </tbody>
+                          </table>
+                        </div>
+
+                        <p><b>Contribution to R² (Shapley)</b></p>
+                        <div class="table-responsive">
+                          <table class="table table-sm table-bordered align-middle small">
+                            <thead class="table-light">
+                              <tr>
+                                <th>Factor</th>
+                                <th class="text-end">Share of R²</th>
+                                <th>Effect in final model</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr><td>US 10-year real yield</td><td class="text-end">49.5%</td><td>Negative; strong before 2022, not significant after</td></tr>
+                              <tr><td>US dollar index</td><td class="text-end">38.6%</td><td>Negative, significant</td></tr>
+                              <tr><td>2022 structural break</td><td class="text-end">3.9%</td><td>Upward level shift</td></tr>
+                              <tr><td>Fed funds rate</td><td class="text-end">2.8%</td><td>Negative, significant</td></tr>
+                              <tr><td>VIX</td><td class="text-end">2.2%</td><td>Positive, significant (safe-haven demand)</td></tr>
+                              <tr><td>Breakeven inflation, CPI, oil, GPR</td><td class="text-end">2.9%</td><td>Not significant</td></tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <p>Neither realized nor expected inflation explains monthly gold returns once the dollar and real yields are controlled for, and geopolitical risk is not significant at monthly frequency, likely because gold reacts within days and part of that reaction is captured by VIX and the dollar.</p>
+
+                        <p><b>Limitations</b></p>
+                        <p>• <b>Association, Not Causation:</b> Factors and gold are observed in the same month, so the model describes co-movement and cannot forecast when factors will move.</p>
+                        <p>• <b>Short Post-Break Sample:</b> Only 57 months follow the break, so post-2022 estimates are imprecise and sensitive to new data.</p>
+                        <p>• <b>Unobserved Demand:</b> Central-bank purchases and gold ETF flows are not in the model, so the post-2022 drift is described rather than explained.</p>
+                        <p>• <b>Large Unexplained Share:</b> About 64% of monthly variation remains unexplained, which is why scenario price ranges are wide.</p>
+                        <p>• <b>Data Source:</b> Yahoo Finance continuous futures are used for gold and oil rather than official benchmark prices.</p>
+                        <p>• <b>Not Investment Advice:</b> The app is intended for education and research only.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="project-features" data-aos="fade-up" data-aos-delay="300">
+                <h3><i class="bi bi-stars"></i> Key Features</h3>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <ul class="feature-list">
+                      <li><i class="bi bi-check2-circle"></i> 8 Macro Drivers, 201 Months of Data</li>
+                      <li><i class="bi bi-check2-circle"></i> 2022 Regime Shift Detection</li>
+                      <li><i class="bi bi-check2-circle"></i> Newey–West Robust Inference</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-6">
+                    <ul class="feature-list">
+                      <li><i class="bi bi-check2-circle"></i> Interactive Scenario Simulator (USD &amp; IDR)</li>
+                      <li><i class="bi bi-check2-circle"></i> Shapley R² Decomposition</li>
+                      <li><i class="bi bi-check2-circle"></i> Full Diagnostic Reports</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-buttons" data-aos="fade-up" data-aos-delay="400">
+                <a href="https://huggingface.co/spaces/Yabunayya/gold-decoder" target="_blank" class="btn-view-project">View Live Project</a>
+                <a href="#" class="btn-next-project">Next Project <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Details Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Style</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://x.com/YabunayyaH"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.facebook.com/share/1A33Qwk4ka/"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/yabunayyah?xtok=MTJna3o3bm93enB0Mg=="><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/yabunayya-habibi-086b30115/"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
